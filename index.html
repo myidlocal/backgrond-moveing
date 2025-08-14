@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 960px;
+            margin: auto;
+            height: 100vh;
+            background-image: url("img/bg.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: 0px 50%;
+            animation: bgMove 2s linear infinite;
+            position: relative;
+            border: 0px solid red;
+        }
+
+        @keyframes bgMove {
+            0% {
+                background-position: 0px 50%;
+                /* background-size: 100% 100%; */
+            }
+
+            100% {
+                background-position: 100% 50%;
+                /* background-size: 200% 100%; */
+            }
+        }
+
+
+        .animals{
+            display: flex;
+            gap:20px;
+        }
+
+        .animals img:nth-child(1){
+             width:150px;
+            position: absolute;
+            bottom:150px;
+            left:100px;
+            border:0px solid red;
+        }
+
+         .animals img:nth-child(2){
+            width:100px;
+            position: absolute;
+            bottom:150px;
+            left:350px;
+            border:0px solid red;
+        }
+
+        .animals img:nth-child(3){
+            width:50px;
+            position: absolute;
+            bottom:150px;
+            left:550px;
+            border:0px solid red;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="animals">
+            <img src="img/b.gif" alt="">
+            <img src="img/c.gif" alt="">
+            <img src="img/a.gif" alt="">
+        </div>
+
+    </div>
+</body>
+
+</html>
